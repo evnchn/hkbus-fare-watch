@@ -1,15 +1,19 @@
 # Standing fare divergences
 
-Updated 2026-12-01T16:56:54Z. 192 stops across 1446 compared route directions (32 skipped, 0 failed).
+Updated 2026-12-02T22:21:56Z. 266 stops across 1446 compared route directions (32 skipped, 0 failed).
 
 ## By route direction
 
-58 route directions.
+62 route directions.
 
 | route | dir | stops | pattern |
 |---|---|---:|---|
+| A41P (service type 3) | I | 23 | section: app $15.2 below KMB at 23 stops |
 | 118 (service type 2) | O | 20 | section: app $1.6 above KMB at 14 stops; section: app $0.7 above KMB at 6 stops |
 | 264X | I | 19 | section: app $2.0 above KMB at 19 stops |
+| A41P | I | 17 | section: app $15.2 below KMB at 17 stops |
+| A41P (service type 2) | I | 17 | section: app $15.2 below KMB at 17 stops |
+| N287 | O | 17 | section: app $9.5 below KMB at 17 stops |
 | 118 (service type 3) | O | 15 | section: app $1.6 above KMB at 14 stops; app $0.7 above KMB at 1 stop |
 | 84M (service type 3) | O | 15 | section: app $1.1 above KMB at 11 stops; section: app $1.0 above KMB at 4 stops |
 | 85P | I | 12 | section: app $0.5 above KMB at 12 stops |
@@ -260,6 +264,80 @@ Updated 2026-12-01T16:56:54Z. 192 stops across 1446 compared route directions (3
 | 98C | I | 安達臣道 | 11.3 | 5.8 |
 | 98E | I | 安達臣道 | 11.3 | 5.8 |
 | 98P | I | 安達臣道 | 11.3 | 5.8 |
+| A41P | I | 沙田第一城 | 13.8 | 29.0 |
+| A41P | I | 石門轉車站 - 濱景花園 | 13.8 | 29.0 |
+| A41P | I | 沙田醫院 | 13.8 | 29.0 |
+| A41P | I | 亞公角 | 13.8 | 29.0 |
+| A41P | I | 富安巴士總站 | 13.8 | 29.0 |
+| A41P | I | 錦泰苑 | 13.8 | 29.0 |
+| A41P | I | 德信中學 | 13.8 | 29.0 |
+| A41P | I | 海典灣 | 13.8 | 29.0 |
+| A41P | I | 聽濤雅苑 | 13.8 | 29.0 |
+| A41P | I | 頌安邨 | 13.8 | 29.0 |
+| A41P | I | 耀安邨總站 | 13.8 | 29.0 |
+| A41P | I | 福安花園 | 13.8 | 29.0 |
+| A41P | I | 海栢花園 | 13.8 | 29.0 |
+| A41P | I | 馬鞍山警署 | 13.8 | 29.0 |
+| A41P | I | 錦英苑 | 13.8 | 29.0 |
+| A41P | I | 錦龍苑 | 13.8 | 29.0 |
+| A41P | I | 利安邨 | 13.8 | 29.0 |
+| A41P (service type 2) | I | 沙田第一城 | 13.8 | 29.0 |
+| A41P (service type 2) | I | 石門轉車站 - 濱景花園 | 13.8 | 29.0 |
+| A41P (service type 2) | I | 沙田醫院 | 13.8 | 29.0 |
+| A41P (service type 2) | I | 亞公角 | 13.8 | 29.0 |
+| A41P (service type 2) | I | 富安巴士總站 | 13.8 | 29.0 |
+| A41P (service type 2) | I | 錦泰苑 | 13.8 | 29.0 |
+| A41P (service type 2) | I | 德信中學 | 13.8 | 29.0 |
+| A41P (service type 2) | I | 海典灣 | 13.8 | 29.0 |
+| A41P (service type 2) | I | 聽濤雅苑 | 13.8 | 29.0 |
+| A41P (service type 2) | I | 頌安邨 | 13.8 | 29.0 |
+| A41P (service type 2) | I | 耀安邨總站 | 13.8 | 29.0 |
+| A41P (service type 2) | I | 福安花園 | 13.8 | 29.0 |
+| A41P (service type 2) | I | 海栢花園 | 13.8 | 29.0 |
+| A41P (service type 2) | I | 馬鞍山警署 | 13.8 | 29.0 |
+| A41P (service type 2) | I | 錦英苑 | 13.8 | 29.0 |
+| A41P (service type 2) | I | 錦龍苑 | 13.8 | 29.0 |
+| A41P (service type 2) | I | 利安邨 | 13.8 | 29.0 |
+| A41P (service type 3) | I | 沙田第一城 | 13.8 | 29.0 |
+| A41P (service type 3) | I | 石門轉車站 - 濱景花園 | 13.8 | 29.0 |
+| A41P (service type 3) | I | 沙田醫院 | 13.8 | 29.0 |
+| A41P (service type 3) | I | 亞公角 | 13.8 | 29.0 |
+| A41P (service type 3) | I | 富安巴士總站 | 13.8 | 29.0 |
+| A41P (service type 3) | I | 錦泰苑 | 13.8 | 29.0 |
+| A41P (service type 3) | I | 德信中學 | 13.8 | 29.0 |
+| A41P (service type 3) | I | 海典灣 | 13.8 | 29.0 |
+| A41P (service type 3) | I | 聽濤雅苑 | 13.8 | 29.0 |
+| A41P (service type 3) | I | 頌安邨 | 13.8 | 29.0 |
+| A41P (service type 3) | I | 耀安邨總站 | 13.8 | 29.0 |
+| A41P (service type 3) | I | 福安花園 | 13.8 | 29.0 |
+| A41P (service type 3) | I | 海栢花園 | 13.8 | 29.0 |
+| A41P (service type 3) | I | 馬鞍山警署 | 13.8 | 29.0 |
+| A41P (service type 3) | I | 錦英苑 | 13.8 | 29.0 |
+| A41P (service type 3) | I | 錦龍苑 | 13.8 | 29.0 |
+| A41P (service type 3) | I | 利安邨 | 13.8 | 29.0 |
+| A41P (service type 3) | I | 烏溪沙站 | 13.8 | 29.0 |
+| A41P (service type 3) | I | 樟木頭帝琴灣 | 13.8 | 29.0 |
+| A41P (service type 3) | I | 泥涌 | 13.8 | 29.0 |
+| A41P (service type 3) | I | 輋下 | 13.8 | 29.0 |
+| A41P (service type 3) | I | 馬牯纜 | 13.8 | 29.0 |
+| A41P (service type 3) | I | 西沙 GO PARK | 13.8 | 29.0 |
 | E33P | O | 屯門赤鱲角隧道轉車站 | 4.5 | 12.4 |
+| N287 | O | 沙田第一城 | 9.8 | 19.3 |
+| N287 | O | 石門轉車站 - 濱景花園 | 9.8 | 19.3 |
+| N287 | O | 沙田醫院 | 9.8 | 19.3 |
+| N287 | O | 亞公角 | 9.8 | 19.3 |
+| N287 | O | 富安花園 | 9.8 | 19.3 |
+| N287 | O | 錦泰苑 | 9.8 | 19.3 |
+| N287 | O | 德信中學 | 9.8 | 19.3 |
+| N287 | O | 海典灣 | 9.8 | 19.3 |
+| N287 | O | 欣安邨 | 9.8 | 19.3 |
+| N287 | O | 聽濤雅苑 | 9.8 | 19.3 |
+| N287 | O | 頌安邨 | 9.8 | 19.3 |
+| N287 | O | 福安花園 | 9.8 | 19.3 |
+| N287 | O | 海栢花園 | 9.8 | 19.3 |
+| N287 | O | 馬鞍山警署 | 9.8 | 19.3 |
+| N287 | O | 錦英苑 | 9.8 | 19.3 |
+| N287 | O | 錦龍苑 | 9.8 | 19.3 |
+| N287 | O | 利安邨 | 9.8 | 19.3 |
 | N30 | I | 天水圍站 | 9.4 | 7.1 |
 | T74 | O | 大老山隧道 | 7.4 | 14.9 |
