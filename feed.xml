@@ -4,7 +4,13 @@
   <link href="https://evnchn.github.io/hkbus-fare-watch/feed.xml" rel="self"/>
   <id>tag:evnchn.github.io,2026:hkbus-fare-watch</id>
   <author><name>hkbus fare divergence watch</name><uri>https://github.com/evnchn/hkbus-fare-watch</uri></author>
-  <updated>2026-12-04T01:42:03Z</updated>
+  <updated>2026-12-05T08:43:07Z</updated>
+  <entry>
+    <title>Fare divergence: 9 new, 2 resolved</title>
+    <id>tag:evnchn.github.io,2026:hkbus-fare-watch/2026-12-05T08:43:07Z</id>
+    <updated>2026-12-05T08:43:07Z</updated>
+    <content type="html">&lt;h3&gt;Now diverging&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;290E outbound at 葵芳廣場: app shows $6.5, KMB publishes $12.1&lt;/li&gt;&lt;li&gt;290E outbound at 光輝圍: app shows $6.5, KMB publishes $12.1&lt;/li&gt;&lt;li&gt;290E outbound at 葵涌健全街: app shows $6.5, KMB publishes $12.1&lt;/li&gt;&lt;li&gt;290E outbound at 大窩口轉車站-大窩口站: app shows $6.5, KMB publishes $12.1&lt;/li&gt;&lt;li&gt;290E outbound at 荃灣眾安街: app shows $6.5, KMB publishes $12.1&lt;/li&gt;&lt;li&gt;290E outbound at 荃灣大河道: app shows $6.5, KMB publishes $12.1&lt;/li&gt;&lt;li&gt;61X outbound at 屯門市中心總站: app shows $5.1, KMB publishes $15.8&lt;/li&gt;&lt;li&gt;61X outbound at 安定邨: app shows $5.1, KMB publishes $15.8&lt;/li&gt;&lt;li&gt;61X outbound at 兆麟苑: app shows $5.1, KMB publishes $15.8&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;No longer diverging&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;269C inbound at 大欖隧道轉車站: was $20.8 against KMB's $11.5, now agrees&lt;/li&gt;&lt;li&gt;61X inbound at 屯門公路轉車站: was $15.8 against KMB's $9.6, now agrees&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;216 standing findings, across 1465 compared route directions.&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>Fare divergence: 57 resolved</title>
     <id>tag:evnchn.github.io,2026:hkbus-fare-watch/2026-12-04T01:42:03Z</id>

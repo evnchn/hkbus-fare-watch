@@ -1,6 +1,6 @@
 # Standing fare divergences
 
-Updated 2026-12-04T01:42:03Z. 209 stops across 1446 compared route directions (32 skipped, 0 failed).
+Updated 2026-12-05T08:43:07Z. 216 stops across 1465 compared route directions (15 skipped, 0 failed).
 
 ## By route direction
 
@@ -19,12 +19,14 @@ Updated 2026-12-04T01:42:03Z. 209 stops across 1446 compared route directions (3
 | 93K | O | 8 | section: app $2.0 above KMB at 8 stops |
 | 263A | O | 7 | section: app $0.3 above KMB at 7 stops |
 | 264X | O | 6 | section: app $2.0 above KMB at 6 stops |
+| 290E | O | 6 | section: app $5.6 below KMB at 6 stops |
 | 73B (service type 4) | O | 6 | section: app $0.6 below KMB at 6 stops |
 | 272A (service type 3) | O | 5 | section: app $0.5 above KMB at 5 stops |
 | 65K | O | 5 | section: app $0.9 above KMB at 5 stops |
 | 88X (service type 2) | O | 4 | section: app $4.2 above KMB at 4 stops |
 | 215X | I | 3 | KMB changes fare one stop later than the app at 3 stops |
 | 31 | O | 3 | section: app $0.3 above KMB at 3 stops |
+| 61X | O | 3 | section: app $10.7 below KMB at 3 stops |
 | 603A | I | 2 | KMB changes fare one stop earlier than the app at 2 stops |
 | 63 | I | 2 | KMB changes fare one stop later than the app at 2 stops |
 | 87E | O | 2 | section: app $3.5 below KMB at 2 stops |
@@ -35,7 +37,6 @@ Updated 2026-12-04T01:42:03Z. 209 stops across 1446 compared route directions (3
 | 259D | I | 1 | KMB changes fare one stop earlier than the app at 1 stop |
 | 260X | I | 1 | KMB changes fare one stop earlier than the app at 1 stop |
 | 263A | I | 1 | KMB changes fare one stop earlier than the app at 1 stop |
-| 269C | I | 1 | KMB changes fare one stop earlier than the app at 1 stop |
 | 269D | I | 1 | KMB changes fare one stop earlier than the app at 1 stop |
 | 281A | I | 1 | KMB changes fare one stop later than the app at 1 stop |
 | 307P | I | 1 | KMB changes fare one stop earlier than the app at 1 stop |
@@ -45,7 +46,6 @@ Updated 2026-12-04T01:42:03Z. 209 stops across 1446 compared route directions (3
 | 59X | I | 1 | KMB changes fare one stop earlier than the app at 1 stop |
 | 606X | I | 1 | KMB changes fare one stop earlier than the app at 1 stop |
 | 60X | I | 1 | KMB changes fare one stop earlier than the app at 1 stop |
-| 61X | I | 1 | KMB changes fare one stop earlier than the app at 1 stop |
 | 62X | I | 1 | KMB changes fare one stop earlier than the app at 1 stop |
 | 63X | I | 1 | KMB changes fare one stop earlier than the app at 1 stop |
 | 66X | I | 1 | KMB changes fare one stop earlier than the app at 1 stop |
@@ -157,7 +157,6 @@ Updated 2026-12-04T01:42:03Z. 209 stops across 1446 compared route directions (3
 | 264X | O | 大埔安祥路 | 18.9 | 16.9 |
 | 264X | O | 大埔安慈路 | 18.9 | 16.9 |
 | 264X | O | 太和廣場 | 18.9 | 16.9 |
-| 269C | I | 大欖隧道轉車站 | 20.8 | 11.5 |
 | 269D | I | 大欖隧道轉車站 | 9.6 | 11.5 |
 | 272A (service type 3) | O | 科研路 | 5.1 | 4.6 |
 | 272A (service type 3) | O | 科學園(第一期) | 5.1 | 4.6 |
@@ -165,6 +164,12 @@ Updated 2026-12-04T01:42:03Z. 209 stops across 1446 compared route directions (3
 | 272A (service type 3) | O | 水上活動中心 | 5.1 | 4.6 |
 | 272A (service type 3) | O | 馬料水公眾碼頭 | 5.1 | 4.6 |
 | 281A | I | 映月台 | 6.3 | 9.0 |
+| 290E | O | 葵芳廣場 | 6.5 | 12.1 |
+| 290E | O | 光輝圍 | 6.5 | 12.1 |
+| 290E | O | 葵涌健全街 | 6.5 | 12.1 |
+| 290E | O | 大窩口轉車站-大窩口站 | 6.5 | 12.1 |
+| 290E | O | 荃灣眾安街 | 6.5 | 12.1 |
+| 290E | O | 荃灣大河道 | 6.5 | 12.1 |
 | 307P | I | 大埔中心第五期 | 7.7 | 6.8 |
 | 31 | O | 葵涌屏麗徑 | 5.1 | 4.8 |
 | 31 | O | 葵涌石英徑 | 5.1 | 4.8 |
@@ -186,7 +191,9 @@ Updated 2026-12-04T01:42:03Z. 209 stops across 1446 compared route directions (3
 | 603A | I | 高怡邨 | 7.5 | 6.1 |
 | 606X | I | 東隧轉車站 | 14.4 | 7.7 |
 | 60X | I | 屯門公路轉車站 | 14.6 | 9.6 |
-| 61X | I | 屯門公路轉車站 | 15.8 | 9.6 |
+| 61X | O | 屯門市中心總站 | 5.1 | 15.8 |
+| 61X | O | 安定邨 | 5.1 | 15.8 |
+| 61X | O | 兆麟苑 | 5.1 | 15.8 |
 | 62X | I | 屯門公路轉車站 | 18.8 | 9.6 |
 | 63 | I | 小欖 | 7.2 | 10.2 |
 | 63 | I | 屯門大會堂 | 5.8 | 7.2 |
