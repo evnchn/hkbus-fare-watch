@@ -4,7 +4,13 @@
   <link href="https://evnchn.github.io/hkbus-fare-watch/feed.xml" rel="self"/>
   <id>tag:evnchn.github.io,2026:hkbus-fare-watch</id>
   <author><name>hkbus fare divergence watch</name><uri>https://github.com/evnchn/hkbus-fare-watch</uri></author>
-  <updated>2026-12-05T08:43:07Z</updated>
+  <updated>2026-12-07T09:20:38Z</updated>
+  <entry>
+    <title>Fare divergence: 6 resolved</title>
+    <id>tag:evnchn.github.io,2026:hkbus-fare-watch/2026-12-07T09:20:38Z</id>
+    <updated>2026-12-07T09:20:38Z</updated>
+    <content type="html">&lt;h3&gt;No longer diverging&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;290E outbound at 葵芳廣場: was $6.5 against KMB's $12.1, now agrees&lt;/li&gt;&lt;li&gt;290E outbound at 光輝圍: was $6.5 against KMB's $12.1, now agrees&lt;/li&gt;&lt;li&gt;290E outbound at 葵涌健全街: was $6.5 against KMB's $12.1, now agrees&lt;/li&gt;&lt;li&gt;290E outbound at 大窩口轉車站-大窩口站: was $6.5 against KMB's $12.1, now agrees&lt;/li&gt;&lt;li&gt;290E outbound at 荃灣眾安街: was $6.5 against KMB's $12.1, now agrees&lt;/li&gt;&lt;li&gt;290E outbound at 荃灣大河道: was $6.5 against KMB's $12.1, now agrees&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;210 standing findings, across 1465 compared route directions.&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>Fare divergence: 9 new, 2 resolved</title>
     <id>tag:evnchn.github.io,2026:hkbus-fare-watch/2026-12-05T08:43:07Z</id>

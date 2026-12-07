@@ -1,10 +1,10 @@
 # Standing fare divergences
 
-Updated 2026-12-06T08:30:14Z. 216 stops across 1465 compared route directions (15 skipped, 0 failed).
+Updated 2026-12-07T09:20:38Z. 210 stops across 1465 compared route directions (15 skipped, 0 failed).
 
 ## By route direction
 
-59 route directions.
+58 route directions.
 
 | route | dir | stops | pattern |
 |---|---|---:|---|
@@ -19,7 +19,6 @@ Updated 2026-12-06T08:30:14Z. 216 stops across 1465 compared route directions (1
 | 93K | O | 8 | section: app $2.0 above KMB at 8 stops |
 | 263A | O | 7 | section: app $0.3 above KMB at 7 stops |
 | 264X | O | 6 | section: app $2.0 above KMB at 6 stops |
-| 290E | O | 6 | section: app $5.6 below KMB at 6 stops |
 | 73B (service type 4) | O | 6 | section: app $0.6 below KMB at 6 stops |
 | 272A (service type 3) | O | 5 | section: app $0.5 above KMB at 5 stops |
 | 65K | O | 5 | section: app $0.9 above KMB at 5 stops |
@@ -164,12 +163,6 @@ Updated 2026-12-06T08:30:14Z. 216 stops across 1465 compared route directions (1
 | 272A (service type 3) | O | 水上活動中心 | 5.1 | 4.6 |
 | 272A (service type 3) | O | 馬料水公眾碼頭 | 5.1 | 4.6 |
 | 281A | I | 映月台 | 6.3 | 9.0 |
-| 290E | O | 葵芳廣場 | 6.5 | 12.1 |
-| 290E | O | 光輝圍 | 6.5 | 12.1 |
-| 290E | O | 葵涌健全街 | 6.5 | 12.1 |
-| 290E | O | 大窩口轉車站-大窩口站 | 6.5 | 12.1 |
-| 290E | O | 荃灣眾安街 | 6.5 | 12.1 |
-| 290E | O | 荃灣大河道 | 6.5 | 12.1 |
 | 307P | I | 大埔中心第五期 | 7.7 | 6.8 |
 | 31 | O | 葵涌屏麗徑 | 5.1 | 4.8 |
 | 31 | O | 葵涌石英徑 | 5.1 | 4.8 |
