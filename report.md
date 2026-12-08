@@ -1,6 +1,6 @@
 # Standing fare divergences
 
-Updated 2026-12-07T09:20:38Z. 210 stops across 1465 compared route directions (15 skipped, 0 failed).
+Updated 2026-12-08T11:35:05Z. 210 stops across 1465 compared route directions (15 skipped, 0 failed).
 
 ## By route direction
 
