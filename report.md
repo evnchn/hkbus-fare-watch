@@ -1,10 +1,10 @@
 # Standing fare divergences
 
-Updated 2026-12-17T06:52:33Z. 210 stops across 1464 compared route directions (15 skipped, 0 failed).
+Updated 2026-12-18T06:07:56Z. 208 stops across 1464 compared route directions (15 skipped, 0 failed).
 
 ## By route direction
 
-58 route directions.
+57 route directions.
 
 | route | dir | stops | pattern |
 |---|---|---:|---|
@@ -28,7 +28,6 @@ Updated 2026-12-17T06:52:33Z. 210 stops across 1464 compared route directions (1
 | 61X | O | 3 | section: app $10.7 below KMB at 3 stops |
 | 603A | I | 2 | KMB changes fare one stop earlier than the app at 2 stops |
 | 63 | I | 2 | KMB changes fare one stop later than the app at 2 stops |
-| 87E | O | 2 | section: app $3.5 below KMB at 2 stops |
 | 91B | O | 2 | section: app $0.2 below KMB at 2 stops |
 | 106 | I | 1 | KMB changes fare one stop earlier than the app at 1 stop |
 | 23M | O | 1 | KMB changes fare one stop later than the app at 1 stop |
@@ -237,8 +236,6 @@ Updated 2026-12-17T06:52:33Z. 210 stops across 1464 compared route directions (1
 | 85P | I | 烏溪沙路 | 5.6 | 5.1 |
 | 85P | I | 樟木頭帝琴灣 | 5.6 | 5.1 |
 | 87C | O | 獅子山隧道 | 7.4 | 10.8 |
-| 87E | O | 利安邨 | 10.8 | 14.3 |
-| 87E | O | 富寶花園 | 10.8 | 14.3 |
 | 88X (service type 2) | I | 麗港公園 | 11.6 | 9.4 |
 | 88X (service type 2) | O | 九龍灣站(東九文化中心) | 11.6 | 7.4 |
 | 88X (service type 2) | O | 觀塘道休憩處 | 11.6 | 7.4 |
