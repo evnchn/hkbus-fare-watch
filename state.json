@@ -1,11 +1,11 @@
 {
   "coverage": {
     "carried": 0,
-    "compared": 1464,
+    "compared": 1465,
     "failed": 0,
     "skipped": {
       "stop count": 13,
-      "stop location": 2
+      "stop location": 1
     },
     "targets": 1479,
     "unobserved": [
@@ -13,7 +13,6 @@
       "107P+1+CYBERPORT+LAGUNA VERDE",
       "115+1+CENTRAL (MACAO FERRY)+KOWLOON CITY FERRY",
       "241X+1+TSING YI (CHEUNG CHING ESTATE)+KOWLOON CITY FERRY",
-      "270+1+TSUI LAI GARDEN+TIN PING ESTATE (CIRCULAR)",
       "270+2+TIN PING ESTATE BUS TERMINUS+TSUI LAI GARDEN",
       "270B+2+SHEUNG SHUI+OLYMPIC STATION",
       "45+1+KWAI CHUNG (LAI YIU ESTATE)+KOWLOON CITY FERRY",
@@ -2343,5 +2342,5 @@
   ],
   "published": "2026-12-18T06:07:56Z",
   "unchecked": [],
-  "updated": "2026-12-22T07:17:24Z"
+  "updated": "2026-12-23T06:50:39Z"
 }
