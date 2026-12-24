@@ -1,10 +1,10 @@
 # Standing fare divergences
 
-Updated 2026-12-23T06:50:39Z. 208 stops across 1465 compared route directions (14 skipped, 0 failed).
+Updated 2026-12-24T06:59:47Z. 218 stops across 1465 compared route directions (14 skipped, 0 failed).
 
 ## By route direction
 
-57 route directions.
+58 route directions.
 
 | route | dir | stops | pattern |
 |---|---|---:|---|
@@ -14,6 +14,7 @@ Updated 2026-12-23T06:50:39Z. 208 stops across 1465 compared route directions (1
 | 118 (service type 3) | O | 15 | section: app $1.6 above KMB at 14 stops; app $0.7 above KMB at 1 stop |
 | 84M (service type 3) | O | 15 | section: app $1.1 above KMB at 11 stops; section: app $1.0 above KMB at 4 stops |
 | 85P | I | 12 | section: app $0.5 above KMB at 12 stops |
+| E43 | I | 10 | section: app $9.9 below KMB at 10 stops |
 | 23 | O | 9 | section: app $0.4 above KMB at 9 stops |
 | 5C (service type 2) | I | 9 | section: app $0.9 above KMB at 9 stops |
 | 93K | O | 8 | section: app $2.0 above KMB at 8 stops |
@@ -259,6 +260,16 @@ Updated 2026-12-23T06:50:39Z. 208 stops across 1465 compared route directions (1
 | 98E | I | 安達臣道 | 11.3 | 5.8 |
 | 98P | I | 安達臣道 | 11.3 | 5.8 |
 | E33P | O | 屯門赤鱲角隧道轉車站 | 4.5 | 12.4 |
+| E43 | I | 御皇庭 | 4.9 | 14.8 |
+| E43 | I | 御景峰 | 4.9 | 14.8 |
+| E43 | I | 天平邨總站 | 4.9 | 14.8 |
+| E43 | I | 皇府山 | 4.9 | 14.8 |
+| E43 | I | 粉嶺樓路 | 4.9 | 14.8 |
+| E43 | I | 禮賢會中學 | 4.9 | 14.8 |
+| E43 | I | 粉嶺消防局 | 4.9 | 14.8 |
+| E43 | I | 粉嶺站轉車站 - 祥華邨 | 4.9 | 14.8 |
+| E43 | I | 粉嶺中心 | 4.9 | 14.8 |
+| E43 | I | 塘坑 | 4.9 | 14.8 |
 | N287 | O | 沙田第一城 | 9.8 | 19.3 |
 | N287 | O | 石門轉車站 - 濱景花園 | 9.8 | 19.3 |
 | N287 | O | 沙田醫院 | 9.8 | 19.3 |

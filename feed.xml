@@ -4,7 +4,13 @@
   <link href="https://evnchn.github.io/hkbus-fare-watch/feed.xml" rel="self"/>
   <id>tag:evnchn.github.io,2026:hkbus-fare-watch</id>
   <author><name>hkbus fare divergence watch</name><uri>https://github.com/evnchn/hkbus-fare-watch</uri></author>
-  <updated>2026-12-18T06:07:56Z</updated>
+  <updated>2026-12-24T06:59:47Z</updated>
+  <entry>
+    <title>Fare divergence: 10 new</title>
+    <id>tag:evnchn.github.io,2026:hkbus-fare-watch/2026-12-24T06:59:47Z</id>
+    <updated>2026-12-24T06:59:47Z</updated>
+    <content type="html">&lt;h3&gt;Now diverging&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;E43 inbound at 御皇庭: app shows $4.9, KMB publishes $14.8&lt;/li&gt;&lt;li&gt;E43 inbound at 御景峰: app shows $4.9, KMB publishes $14.8&lt;/li&gt;&lt;li&gt;E43 inbound at 天平邨總站: app shows $4.9, KMB publishes $14.8&lt;/li&gt;&lt;li&gt;E43 inbound at 皇府山: app shows $4.9, KMB publishes $14.8&lt;/li&gt;&lt;li&gt;E43 inbound at 粉嶺樓路: app shows $4.9, KMB publishes $14.8&lt;/li&gt;&lt;li&gt;E43 inbound at 禮賢會中學: app shows $4.9, KMB publishes $14.8&lt;/li&gt;&lt;li&gt;E43 inbound at 粉嶺消防局: app shows $4.9, KMB publishes $14.8&lt;/li&gt;&lt;li&gt;E43 inbound at 粉嶺站轉車站 - 祥華邨: app shows $4.9, KMB publishes $14.8&lt;/li&gt;&lt;li&gt;E43 inbound at 粉嶺中心: app shows $4.9, KMB publishes $14.8&lt;/li&gt;&lt;li&gt;E43 inbound at 塘坑: app shows $4.9, KMB publishes $14.8&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;218 standing findings, across 1465 compared route directions.&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>Fare divergence: 2 resolved</title>
     <id>tag:evnchn.github.io,2026:hkbus-fare-watch/2026-12-18T06:07:56Z</id>
