@@ -44,9 +44,9 @@ class Clock:
         return dt.datetime(2026, 1, 1, 0, 0, self.n, tzinfo=dt.timezone.utc)
 
 
-def run(d, clock):
+def run(d, clock, get=fake_get):
     saved = (farewatch.get, farewatch.HERE, farewatch.datetime)
-    farewatch.get, farewatch.HERE, farewatch.datetime = fake_get, d, clock
+    farewatch.get, farewatch.HERE, farewatch.datetime = get, d, clock
     try:
         with contextlib.redirect_stdout(io.StringIO()):
             farewatch.main()
@@ -121,6 +121,61 @@ def a_truncated_list_points_at_the_standing_list():
         feed = run(d, Clock())
     assert "and 1 more" in feed, feed[-700:]
     assert farewatch.REPORT_URL.replace("&", "&amp;") in feed, "no link to the report"
+
+
+def priced(app, kmb):
+    """Endpoints where the app and KMB charge these fares, stop by stop."""
+    route = dict(DB["routeList"][KEY], fares=["%.1f" % f for f in app[:N - 1]])
+
+    def get(url, tries=3):
+        if url == farewatch.DB_URL:
+            return dict(DB, routeList={KEY: route})
+        return {"data": {"routeStops": [{"CName": "站 (%s)" % c, "AirFare": "%.1f" % f,
+                                         "X": XY[0], "Y": XY[1]} for c, f in zip(CODES, kmb)]}}
+    return get
+
+
+def titles(feed):
+    return [e.split("<title>")[1].split("</title>")[0] for e in feed.split("<entry>")[1:]]
+
+
+@case
+def a_general_fare_rise_is_one_event_not_thousands_of_findings():
+    """KMB charges the new fares days before the app's source carries them."""
+    old = [5.0] * N
+    wrong = [5.0] * 3 + [6.0] + [5.0] * (N - 4)     # stop S3 already diverges
+    risen = [f + 1 for f in wrong]                  # KMB's new S3 is not the app's old one
+    risen[7] = 5.0                                  # and one fare KMB left alone
+    new = [6.0] * N
+    new[7] = 5.0
+    new[9] = 6.5                                    # the app's new data has a fresh error
+    saved = farewatch.MANY, farewatch.ENOUGH
+    farewatch.MANY = 10                             # ENOUGH stays above what this feed holds
+    clock = Clock()
+    try:
+        with tempfile.TemporaryDirectory() as d:
+            def report():
+                return open(os.path.join(d, "report.md"), encoding="utf-8").read()
+            before = titles(run(d, clock, priced(old, wrong)))
+            start = titles(run(d, clock, priced(old, risen)))
+            paused = report()
+            still = titles(run(d, clock, priced(old, risen)))
+            blind = titles(run(d, clock, priced(old, wrong)))   # too small to call it over
+            farewatch.ENOUGH = 10
+            feed = run(d, clock, priced(new, risen))
+            resumed = report()
+    finally:
+        farewatch.MANY, farewatch.ENOUGH = saved
+    assert start == ["General fare change: findings paused"] + before, start
+    assert "disagree at 25 of 26 compared stops, with KMB higher at 25" in paused, paused
+    assert "| X1 | O | 站 (S3) | 5.0 | 6.0 |" in paused, "lost the findings from before"
+    assert still == start and blind == start, "announced more than once: %s" % blind
+    assert titles(feed) == ["Fare divergence: 1 new",
+                            "General fare change over: findings resume"] + start, titles(feed)
+    assert "站 (S9): app shows $6.5" in feed.split("</entry>")[0], "hid a fresh error"
+    ids = [e.split("<id>")[1].split("</id>")[0] for e in feed.split("<entry>")[1:]]
+    assert len(set(ids)) == len(ids), "two entries share an id: %s" % ids
+    assert "General" not in resumed and "| X1 | O | 站 (S3) | 6.0 | 7.0 |" in resumed, resumed
 
 
 def main():

@@ -274,6 +274,31 @@ def diff(old, new):
     return appeared, resolved, changed
 
 
+# The most on any ordinary day so far is 266 of about 32,000 stops, 0.8%.
+GENERAL, MANY = 0.05, 300
+ENOUGH = 1000  # compared stops; a run that saw fewer cannot say it is over
+
+
+def general_change(was, divergences, seen, stamp):
+    """Describe a fare change across the network, or None on an ordinary day.
+
+    After a general fare rise one side carries the new fares days before the
+    other, so nearly every stop differs. That is one event, not 32,000 findings.
+    """
+    if len(divergences) < max(MANY, GENERAL * len(seen)):
+        return was if len(seen) < ENOUGH else None
+    return {"since": was["since"] if was else stamp,
+            "differ": len(divergences), "compared": len(seen),
+            "higher": sum(d["kmb"] > d["app"] for d in divergences.values())}
+
+
+def describe_general(g):
+    return ("The app and KMB disagree at %d of %d compared stops, with KMB higher at %d. "
+            "That many at once is most likely a general fare change that only one side "
+            "has published so far. Separate findings are paused until the two agree again."
+            % (g["differ"], g["compared"], g["higher"]))
+
+
 def variant(d):
     st = str(d.get("serviceType") or 1)
     return "" if st == "1" else " (service type %s)" % st
@@ -332,12 +357,16 @@ def render_entry(stamp, appeared, resolved, changed, totals, unchecked=()):
                  "route directions.</p>" % (totals["stops"], note, totals["compared"]))
     body = "".join(lines)
 
+    return entry(stamp, stamp, title, body)
+
+
+def entry(ident, stamp, title, body):
     return ("  <entry>\n"
             "    <title>%s</title>\n"
             "    <id>tag:evnchn.github.io,2026:hkbus-fare-watch/%s</id>\n"
             "    <updated>%s</updated>\n"
             "    <content type=\"html\">%s</content>\n"
-            "  </entry>\n" % (escape(title), stamp, stamp, escape(body)))
+            "  </entry>\n" % (escape(title), ident, stamp, escape(body)))
 
 
 def main():
@@ -351,13 +380,30 @@ def main():
 
     divergences, coverage, evidence = sweep()
     migrate(state, evidence)
+    stamp = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    was = state.get("general")
+    general = general_change(was, divergences, evidence["seen"], stamp)
+    if bool(general) != bool(was):
+        title, body = (("General fare change: findings paused", describe_general(general))
+                       if general else
+                       ("General fare change over: findings resume",
+                        "The app and KMB agree again at most stops. The two disagreed "
+                        "from %s to %s." % (was["since"][:10], stamp[:10])))
+        state["entries"].insert(0, entry(stamp + "/general", stamp, title,
+                                         "<p>%s</p>" % escape(body)))
+        state["entries"] = state["entries"][:50]
+        state["published"] = stamp
+        print(title)
+    if general:  # hold the findings from before it, to compare against afterwards
+        divergences = dict(state["divergences"])
     carried = carry_forward(state["divergences"], divergences, evidence)
     coverage["carried"] = len(carried)
     for k, d in state["divergences"].items():
         if k not in divergences and k not in evidence["seen"]:
             d["gone"] = True  # resolved by leaving, not by a compared agreement
     appeared, resolved, changed = diff(state["divergences"], divergences)
-    stamp = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    if was and not general:
+        changed = []  # every amount moved with the fare change
 
     totals = {"stops": len(divergences), "compared": coverage["compared"]}
     # Announce carried findings when the set CHANGES. A route that stays skipped
@@ -380,8 +426,10 @@ def main():
     else:
         print("no change")
 
+    state["general"] = general
     state["divergences"] = divergences
-    state["unchecked"] = sorted(carried)
+    if not general:
+        state["unchecked"] = sorted(carried)
     state["coverage"] = coverage
     state["updated"] = stamp
     state.setdefault("published", stamp)
@@ -407,6 +455,9 @@ def main():
                 "(%d skipped, %d failed).\n\n"
                 % (stamp, len(divergences), coverage["compared"],
                    sum(coverage["skipped"].values()), coverage["failed"]))
+        if general:
+            f.write("**General fare change since %s.** %s The list below is from before "
+                    "it.\n\n" % (general["since"][:10], describe_general(general)))
         rows = summary(divergences)
         f.write("## By route direction\n\n%d route directions.\n\n"
                 "| route | dir | stops | pattern |\n|---|---|---:|---|\n" % len(rows))
