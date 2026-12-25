@@ -14,6 +14,10 @@ This compares the two once a day and publishes the **changes** as an Atom feed.
 An entry is only published when something moves: a stop starts diverging, stops
 diverging, or the amount changes. A quiet day publishes nothing.
 
+After a general fare rise KMB charges the new fares days before the feed carries them,
+so nearly every stop differs. When 5% or more of the compared stops (and at least 300) disagree, the feed
+says so once and pauses separate findings until the two sides agree again.
+
 ## What it does and does not claim
 
 The app renders the TD feed faithfully. Where this feed reports a divergence, it is
