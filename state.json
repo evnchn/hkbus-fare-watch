@@ -1,13 +1,13 @@
 {
   "coverage": {
     "carried": 0,
-    "compared": 1464,
+    "compared": 1462,
     "failed": 0,
     "skipped": {
       "stop count": 13,
       "stop location": 1
     },
-    "targets": 1478,
+    "targets": 1476,
     "unobserved": [
       "102+2+CROSS HARBOUR TUNNEL BBI+SHAU KEI WAN BUS TERMINUS",
       "107P+1+CYBERPORT+LAGUNA VERDE",
@@ -2454,5 +2454,5 @@
   "general": null,
   "published": "2026-12-24T06:59:47Z",
   "unchecked": [],
-  "updated": "2026-12-25T07:19:02Z"
+  "updated": "2026-12-26T06:57:00Z"
 }
