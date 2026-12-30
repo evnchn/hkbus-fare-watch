@@ -1,6 +1,6 @@
 # Standing fare divergences
 
-Updated 2026-12-29T07:55:54Z. 218 stops across 1459 compared route directions (17 skipped, 0 failed).
+Updated 2026-12-30T07:35:24Z. 218 stops across 1459 compared route directions (17 skipped, 0 failed).
 
 ## By route direction
 
@@ -144,7 +144,7 @@ Updated 2026-12-29T07:55:54Z. 218 stops across 1459 compared route directions (1
 | 264X | I | 美湖居 | 18.9 | 16.9 |
 | 264X | I | 景湖居 | 18.9 | 16.9 |
 | 264X | I | 鳳池村 | 18.9 | 16.9 |
-| 264X | I | 香港家庭計劃指導會 | 18.9 | 16.9 |
+| 264X | I | 元朗盲人安老院 | 18.9 | 16.9 |
 | 264X | I | 元朗廣場 | 18.9 | 16.9 |
 | 264X | I | 元朗同樂街 | 18.9 | 16.9 |
 | 264X | I | 元朗谷亭街 | 18.9 | 16.9 |
