@@ -1,11 +1,11 @@
 {
   "coverage": {
     "carried": 0,
-    "compared": 1459,
+    "compared": 1457,
     "failed": 0,
     "skipped": {
-      "stop count": 16,
-      "stop location": 1
+      "stop count": 17,
+      "stop location": 2
     },
     "targets": 1476,
     "unobserved": [
@@ -15,8 +15,10 @@
       "241X+1+TSING YI (CHEUNG CHING ESTATE)+KOWLOON CITY FERRY",
       "270+1+TAI PING BUS TERMINUS, NORTH DISTRICT HOSPITAL+TSUI LAI GARDEN",
       "270B+2+SHEUNG SHUI+OLYMPIC STATION",
+      "271A+1+TSIM SHA TSUI EAST (MODY ROAD)+FU TIP BUS TERMINUS",
       "45+1+KWAI CHUNG (LAI YIU ESTATE)+KOWLOON CITY FERRY",
       "64K+2+SHEUNG TSUEN PLAYGROUND+YUEN LONG (WEST) BUS TERMINUS",
+      "72X+1+MONG KOK (PARK AVENUE)+FU TIP BUS TERMINUS",
       "73B+2+NETHERSOLE HOSPITAL+SHEUNG SHUI BBI - SHEUNG SHUI STATION",
       "76A+1+SHEUNG SHUI STATION+KWU TUNG NORTH (CIRCULAR)",
       "77+1+FUNG WONG LENG ESTATE+CHEUNG LUNG WAI ESTATE",
@@ -2458,5 +2460,5 @@
   "general": null,
   "published": "2026-12-29T07:55:54Z",
   "unchecked": [],
-  "updated": "2027-01-01T07:51:58Z"
+  "updated": "2027-01-02T07:27:57Z"
 }
